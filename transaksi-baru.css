@@ -1,0 +1,231 @@
+.balance-display {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 20px;
+  background: linear-gradient(135deg, #0067fd 0%, #00a0fb 100%);
+  border-radius: 10px;
+  color: #ffffff;
+}
+
+.balance-label {
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.balance-value {
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.transaction-form-container {
+  max-width: 800px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.product-categories {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 15px;
+  margin-bottom: 40px;
+}
+
+.category-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 20px;
+  background-color: #f5f7fa;
+  border: 2px solid transparent;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-family: "Plus Jakarta Sans", Helvetica;
+}
+
+.category-btn:hover {
+  background-color: #ffffff;
+  border-color: #0067fd;
+}
+
+.category-btn.active {
+  background: linear-gradient(135deg, #0067fd 0%, #00a0fb 100%);
+  color: #ffffff;
+  border-color: transparent;
+}
+
+.category-icon {
+  font-size: 32px;
+}
+
+.category-name {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.transaction-form {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.form-label {
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-weight: 600;
+  font-size: 16px;
+  color: #0c162a;
+}
+
+.form-input {
+  padding: 15px 20px;
+  border: 2px solid #e6e6e6;
+  border-radius: 10px;
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-size: 16px;
+  color: #0c162a;
+  transition: border-color 0.3s;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: #0067fd;
+}
+
+.product-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.product-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: #f5f7fa;
+  border: 2px solid transparent;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.product-item:hover {
+  background-color: #ffffff;
+  border-color: #0067fd;
+}
+
+.product-item:has(input:checked) {
+  background-color: #e3f2fd;
+  border-color: #0067fd;
+}
+
+.product-info {
+  flex: 1;
+}
+
+.product-name {
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-weight: 600;
+  font-size: 16px;
+  color: #0c162a;
+  margin-bottom: 5px;
+}
+
+.product-price {
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-weight: 700;
+  font-size: 18px;
+  color: #0067fd;
+}
+
+.product-item input[type="radio"] {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.transaction-summary {
+  padding: 25px;
+  background-color: #f5f7fa;
+  border-radius: 10px;
+}
+
+.summary-title {
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-weight: 700;
+  font-size: 18px;
+  color: #0c162a;
+  margin-bottom: 20px;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #e6e6e6;
+}
+
+.summary-row.total {
+  border-bottom: none;
+  padding-top: 15px;
+  margin-top: 10px;
+  border-top: 2px solid #0067fd;
+}
+
+.summary-label {
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-size: 14px;
+  color: #61758d;
+}
+
+.summary-row.total .summary-label {
+  font-weight: 700;
+  font-size: 16px;
+  color: #0c162a;
+}
+
+.summary-value {
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-weight: 600;
+  font-size: 14px;
+  color: #0c162a;
+}
+
+.summary-row.total .summary-value {
+  font-weight: 800;
+  font-size: 20px;
+  color: #0067fd;
+}
+
+.submit-btn {
+  padding: 18px;
+  background: linear-gradient(90deg, rgba(0, 111, 253, 1) 0%, rgba(0, 160, 251, 1) 100%);
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-weight: 700;
+  font-size: 16px;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+  box-shadow: 0px 4px 15px #006ffd40;
+}
+
+.submit-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0px 6px 20px #006ffd60;
+}

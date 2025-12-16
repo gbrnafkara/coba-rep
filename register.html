@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="globals.css" />
+    <link rel="stylesheet" href="register.css" />
+  </head>
+  <body>
+    <div class="register-page">
+      <div class="register-container">
+        <div class="register-header">
+          <img class="brand-logo" src="https://c.animaapp.com/0mLgtnhg/img/image-51-1@2x.png" />
+          <h1 class="page-title">Daftar Agen <span class="highlight">PulsaSCR</span></h1>
+          <p class="page-subtitle">Mulai bisnis digital Anda sekarang juga</p>
+        </div>
+
+        <div class="register-content">
+          <div class="progress-steps">
+            <div class="step active">
+              <div class="step-number">1</div>
+              <div class="step-label">Data Diri</div>
+            </div>
+            <div class="step-line"></div>
+            <div class="step">
+              <div class="step-number">2</div>
+              <div class="step-label">Informasi Usaha</div>
+            </div>
+            <div class="step-line"></div>
+            <div class="step">
+              <div class="step-number">3</div>
+              <div class="step-label">Verifikasi</div>
+            </div>
+          </div>
+
+          <form class="register-form" id="registerForm">
+            <div class="form-section active" id="step1">
+              <h2 class="section-title">Data Diri</h2>
+              
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label">Nama Lengkap *</label>
+                  <input type="text" class="form-input" id="fullname" placeholder="Masukkan nama lengkap" required>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">NIK *</label>
+                  <input type="text" class="form-input" id="nik" placeholder="Masukkan NIK" required>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label">Email *</label>
+                  <input type="email" class="form-input" id="email" placeholder="email@example.com" required>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Nomor HP (WhatsApp) *</label>
+                  <input type="tel" class="form-input" id="phone" placeholder="08xxxxxxxxxx" required>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Alamat Lengkap *</label>
+                <textarea class="form-textarea" id="address" placeholder="Masukkan alamat lengkap" rows="3" required></textarea>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label">Provinsi *</label>
+                  <select class="form-select" id="province" required>
+                    <option value="">Pilih Provinsi</option>
+                    <option value="jawa-timur">Jawa Timur</option>
+                    <option value="jawa-tengah">Jawa Tengah</option>
+                    <option value="jawa-barat">Jawa Barat</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Kota/Kabupaten *</label>
+                  <select class="form-select" id="city" required>
+                    <option value="">Pilih Kota</option>
+                    <option value="banyuwangi">Banyuwangi</option>
+                    <option value="surabaya">Surabaya</option>
+                    <option value="malang">Malang</option>
+                  </select>
+                </div>
+              </div>
+
+              <button type="button" class="next-btn" onclick="nextStep(2)">Lanjutkan</button>
+            </div>
+
+            <div class="form-section" id="step2">
+              <h2 class="section-title">Informasi Usaha</h2>
+              
+              <div class="form-group">
+                <label class="form-label">Nama Usaha *</label>
+                <input type="text" class="form-input" id="businessName" placeholder="Masukkan nama usaha" required>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Jenis Usaha *</label>
+                <select class="form-select" id="businessType" required>
+                  <option value="">Pilih Jenis Usaha</option>
+                  <option value="konter">Konter Pulsa</option>
+                  <option value="toko">Toko/Warung</option>
+                  <option value="online">Online Shop</option>
+                  <option value="lainnya">Lainnya</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Alamat Usaha *</label>
+                <textarea class="form-textarea" id="businessAddress" placeholder="Masukkan alamat usaha" rows="3" required></textarea>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Username *</label>
+                <input type="text" class="form-input" id="username" placeholder="Pilih username" required>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label">Password *</label>
+                  <input type="password" class="form-input" id="password" placeholder="Minimal 8 karakter" required>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Konfirmasi Password *</label>
+                  <input type="password" class="form-input" id="confirmPassword" placeholder="Ulangi password" required>
+                </div>
+              </div>
+
+              <div class="form-actions">
+                <button type="button" class="back-btn" onclick="prevStep(1)">Kembali</button>
+                <button type="button" class="next-btn" onclick="nextStep(3)">Lanjutkan</button>
+              </div>
+            </div>
+
+            <div class="form-section" id="step3">
+              <h2 class="section-title">Verifikasi</h2>
+              
+              <div class="verification-info">
+                <div class="info-icon">ℹ️</div>
+                <p>Upload dokumen untuk verifikasi akun Anda. Pastikan foto jelas dan dapat dibaca.</p>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Foto KTP *</label>
+                <div class="file-upload">
+                  <input type="file" id="ktpFile" accept="image/*" required>
+                  <label for="ktpFile" class="file-label">
+                    <span class="file-icon">📄</span>
+                    <span class="file-text">Pilih file atau drag & drop</span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Foto Selfie dengan KTP *</label>
+                <div class="file-upload">
+                  <input type="file" id="selfieFile" accept="image/*" required>
+                  <label for="selfieFile" class="file-label">
+                    <span class="file-icon">📷</span>
+                    <span class="file-text">Pilih file atau drag & drop</span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="checkbox-label">
+                  <input type="checkbox" class="checkbox-input" required>
+                  <span>Saya menyetujui <a href="#">Syarat & Ketentuan</a> yang berlaku</span>
+                </label>
+              </div>
+
+              <div class="form-actions">
+                <button type="button" class="back-btn" onclick="prevStep(2)">Kembali</button>
+                <button type="submit" class="submit-btn">Daftar Sekarang</button>
+              </div>
+            </div>
+          </form>
+
+          <div class="login-link">
+            Sudah punya akun? <a href="login.html">Login di sini</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="register.js"></script>
+  </body>
+</html>

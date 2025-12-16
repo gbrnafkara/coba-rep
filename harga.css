@@ -1,0 +1,418 @@
+.harga-page {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  position: relative;
+  background-color: #ffffff;
+}
+
+.frame {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 25px 100px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+  background-color: #ffffff;
+  box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.image {
+  position: relative;
+  width: 124px;
+  height: 73.47px;
+  aspect-ratio: 1.69;
+  object-fit: cover;
+}
+
+.navbar {
+  display: inline-flex;
+  align-items: center;
+  gap: 40px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.nav-link {
+  position: relative;
+  width: fit-content;
+  margin-top: -1.00px;
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-weight: 400;
+  color: #61758d;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: normal;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.nav-link:hover {
+  color: #0067fd;
+}
+
+.nav-link.active {
+  font-weight: 700;
+  color: #0067fd;
+}
+
+.frame-2,
+.frame-3 {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.img {
+  position: relative;
+  width: 20px;
+  height: 20px;
+  aspect-ratio: 1;
+}
+
+.hero-section {
+  padding: 100px 100px 80px;
+  align-self: stretch;
+  width: 100%;
+  background: linear-gradient(102deg, rgba(216, 230, 253, 1) 0%, rgba(255, 255, 255, 1) 50%, rgba(219, 246, 240, 1) 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  max-width: 800px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 10px 20px;
+  background-color: #00daa1;
+  border-radius: 100px;
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 14px;
+}
+
+.hero-title {
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-weight: 800;
+  color: #0c162a;
+  font-size: 49.2px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.highlight {
+  color: #0067fd;
+}
+
+.hero-description {
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-weight: 400;
+  color: #61758d;
+  font-size: 18px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.price-section {
+  padding: 75px 100px;
+  align-self: stretch;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.price-tabs {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.tab-btn {
+  padding: 15px 30px;
+  border-radius: 20px;
+  border: 1px solid #e6e6e6;
+  background-color: #ffffff;
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-weight: 500;
+  color: #61758d;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.tab-btn:hover {
+  border-color: #0067fd;
+  color: #0067fd;
+}
+
+.tab-btn.active {
+  background: linear-gradient(90deg, rgba(0, 111, 253, 1) 0%, rgba(0, 160, 251, 1) 100%);
+  color: #ffffff;
+  border-color: transparent;
+  box-shadow: 0px 4px 10px #006ffd40;
+}
+
+.price-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.price-card {
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  border: 1px solid #e6e6e6;
+  box-shadow: 0px 5px 20px #0067fd1a;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.price-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 10px 30px #0067fd2a;
+}
+
+.operator-logo {
+  display: flex;
+  justify-content: center;
+}
+
+.logo-circle {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-weight: 800;
+  font-size: 24px;
+  color: #ffffff;
+}
+
+.logo-circle.telkomsel {
+  background: linear-gradient(135deg, #e60012 0%, #ff4444 100%);
+}
+
+.logo-circle.indosat {
+  background: linear-gradient(135deg, #ffd500 0%, #ffed4e 100%);
+  color: #0c162a;
+}
+
+.logo-circle.xl {
+  background: linear-gradient(135deg, #0067fd 0%, #00a0fb 100%);
+}
+
+.logo-circle.axis {
+  background: linear-gradient(135deg, #9b30ff 0%, #c77dff 100%);
+}
+
+.product-name {
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-weight: 700;
+  color: #0c162a;
+  font-size: 18px;
+  text-align: center;
+}
+
+.price-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.price {
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-weight: 800;
+  color: #0067fd;
+  font-size: 20px;
+}
+
+.status {
+  padding: 5px 15px;
+  border-radius: 100px;
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-weight: 500;
+  font-size: 12px;
+}
+
+.status.available {
+  background-color: #00daa1;
+  color: #ffffff;
+}
+
+.frame-24 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+  padding: 75px 100px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+  background-color: #0c162a;
+}
+
+.frame-25 {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.frame-13 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 40px;
+  position: relative;
+  flex: 1;
+  flex-grow: 1;
+}
+
+.distributor-pulsa-2 {
+  position: relative;
+  align-self: stretch;
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-weight: 400;
+  color: #cecece;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame-26 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 20px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.frame-27 {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  position: relative;
+  flex: 0 0 auto;
+  border-radius: 20px;
+}
+
+.text-wrapper-13 {
+  position: relative;
+  width: fit-content;
+  margin-top: -1.00px;
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-weight: 500;
+  color: #cecece;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame-28 {
+  display: flex;
+  align-self: stretch;
+  width: 100%;
+  border-radius: 20px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.text-wrapper-14 {
+  position: relative;
+  flex: 1;
+  margin-top: -1.00px;
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-weight: 500;
+  color: #cecece;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.text-wrapper-15 {
+  position: relative;
+  align-self: stretch;
+  margin-top: -1.00px;
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame-29 {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 20px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.text-wrapper-16 {
+  position: relative;
+  width: fit-content;
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-weight: 500;
+  color: #cecece;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.line {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 1px;
+  object-fit: cover;
+}
+
+.text-wrapper-17 {
+  position: relative;
+  width: fit-content;
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-weight: 400;
+  color: #cecece;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: normal;
+}

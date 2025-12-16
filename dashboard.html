@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="globals.css" />
+    <link rel="stylesheet" href="dashboard.css" />
+  </head>
+  <body>
+    <div class="dashboard-page">
+      <aside class="sidebar">
+        <div class="sidebar-header">
+          <img class="sidebar-logo" src="https://c.animaapp.com/0mLgtnhg/img/image-51-1@2x.png" />
+        </div>
+
+        <nav class="sidebar-nav">
+          <a href="dashboard.html" class="nav-item active">
+            <span class="nav-icon">📊</span>
+            <span class="nav-text">Dashboard</span>
+          </a>
+          <a href="transaksi-user.html" class="nav-item">
+            <span class="nav-icon">💳</span>
+            <span class="nav-text">Transaksi</span>
+          </a>
+          <a href="deposit.html" class="nav-item">
+            <span class="nav-icon">💰</span>
+            <span class="nav-text">Deposit</span>
+          </a>
+          <a href="produk.html" class="nav-item">
+            <span class="nav-icon">📦</span>
+            <span class="nav-text">Produk</span>
+          </a>
+          <a href="laporan.html" class="nav-item">
+            <span class="nav-icon">📈</span>
+            <span class="nav-text">Laporan</span>
+          </a>
+          <a href="profil.html" class="nav-item">
+            <span class="nav-icon">👤</span>
+            <span class="nav-text">Profil</span>
+          </a>
+        </nav>
+
+        <div class="sidebar-footer">
+          <button class="logout-btn" onclick="logout()">
+            <span class="nav-icon">🚪</span>
+            <span class="nav-text">Logout</span>
+          </button>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <header class="top-bar">
+          <div class="top-bar-left">
+            <h1 class="page-title">Dashboard</h1>
+            <p class="page-subtitle">Selamat datang kembali, <span id="userName">Agen</span>!</p>
+          </div>
+          <div class="top-bar-right">
+            <div class="notification-btn">
+              <span class="notif-icon">🔔</span>
+              <span class="notif-badge">3</span>
+            </div>
+            <div class="user-profile">
+              <img src="https://ui-avatars.com/api/?name=User&background=0067fd&color=fff" alt="User" class="user-avatar">
+            </div>
+          </div>
+        </header>
+
+        <div class="dashboard-content">
+          <div class="stats-grid">
+            <div class="stat-card balance">
+              <div class="stat-icon">💰</div>
+              <div class="stat-info">
+                <p class="stat-label">Saldo</p>
+                <h3 class="stat-value">Rp 2.500.000</h3>
+                <a href="deposit.html" class="stat-link">Top Up →</a>
+              </div>
+            </div>
+
+            <div class="stat-card">
+              <div class="stat-icon">📊</div>
+              <div class="stat-info">
+                <p class="stat-label">Transaksi Hari Ini</p>
+                <h3 class="stat-value">45</h3>
+                <p class="stat-change positive">+12% dari kemarin</p>
+              </div>
+            </div>
+
+            <div class="stat-card">
+              <div class="stat-icon">💵</div>
+              <div class="stat-info">
+                <p class="stat-label">Omzet Hari Ini</p>
+                <h3 class="stat-value">Rp 1.250.000</h3>
+                <p class="stat-change positive">+8% dari kemarin</p>
+              </div>
+            </div>
+
+            <div class="stat-card">
+              <div class="stat-icon">📈</div>
+              <div class="stat-info">
+                <p class="stat-label">Profit Hari Ini</p>
+                <h3 class="stat-value">Rp 125.000</h3>
+                <p class="stat-change positive">+15% dari kemarin</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="content-grid">
+            <div class="quick-actions">
+              <h2 class="section-title">Transaksi Cepat</h2>
+              <div class="action-grid">
+                <button class="action-btn" onclick="window.location.href='transaksi-baru.html?type=pulsa'">
+                  <span class="action-icon">📱</span>
+                  <span class="action-text">Pulsa</span>
+                </button>
+                <button class="action-btn" onclick="window.location.href='transaksi-baru.html?type=data'">
+                  <span class="action-icon">📶</span>
+                  <span class="action-text">Paket Data</span>
+                </button>
+                <button class="action-btn" onclick="window.location.href='transaksi-baru.html?type=pln'">
+                  <span class="action-icon">⚡</span>
+                  <span class="action-text">Token PLN</span>
+                </button>
+                <button class="action-btn" onclick="window.location.href='transaksi-baru.html?type=game'">
+                  <span class="action-icon">🎮</span>
+                  <span class="action-text">Voucher Game</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="recent-transactions">
+              <div class="section-header">
+                <h2 class="section-title">Transaksi Terakhir</h2>
+                <a href="transaksi-user.html" class="view-all">Lihat Semua →</a>
+              </div>
+              <div class="transaction-list">
+                <div class="transaction-item">
+                  <div class="transaction-icon success">✓</div>
+                  <div class="transaction-info">
+                    <p class="transaction-title">Pulsa Telkomsel 50.000</p>
+                    <p class="transaction-date">Hari ini, 14:30</p>
+                  </div>
+                  <div class="transaction-amount">-Rp 50.500</div>
+                </div>
+
+                <div class="transaction-item">
+                  <div class="transaction-icon success">✓</div>
+                  <div class="transaction-info">
+                    <p class="transaction-title">Token Listrik 100.000</p>
+                    <p class="transaction-date">Hari ini, 13:15</p>
+                  </div>
+                  <div class="transaction-amount">-Rp 101.500</div>
+                </div>
+
+                <div class="transaction-item">
+                  <div class="transaction-icon pending">⏱</div>
+                  <div class="transaction-info">
+                    <p class="transaction-title">Mobile Legends 86 Diamonds</p>
+                    <p class="transaction-date">Hari ini, 12:45</p>
+                  </div>
+                  <div class="transaction-amount">-Rp 20.500</div>
+                </div>
+
+                <div class="transaction-item">
+                  <div class="transaction-icon success">✓</div>
+                  <div class="transaction-info">
+                    <p class="transaction-title">Paket Data XL 10GB</p>
+                    <p class="transaction-date">Kemarin, 16:20</p>
+                  </div>
+                  <div class="transaction-amount">-Rp 55.000</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="chart-section">
+            <h2 class="section-title">Grafik Transaksi 7 Hari Terakhir</h2>
+            <div class="chart-container">
+              <canvas id="transactionChart"></canvas>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <script src="dashboard.js"></script>
+  </body>
+</html>
